@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=F7B500&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Saiyam+Verma+%F0%9F%91%8B;Full+Stack+Developer+%7C+MERN+%2B+Flutter;Open+Source+Enthusiast+%E2%9C%A8;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=F7B500&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Saiyam+Verma+%F0%9F%91%8B;Full+Stack+Developer+%7C+Java+%C2%B7+React+%C2%B7+Flutter;Open+Source+Enthusiast+%E2%9C%A8;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
@@ -23,11 +23,12 @@
 ## 🧑‍💻 About Me
 
 - 🚀 Currently working at **[Salescode.ai](https://salescode.ai)** as a **Software Engineer**
-- 🎓 Final-year **B.Tech.** student at **ABES Engineering College**, Ghaziabad, UP
-- 📱 Building cross-platform apps with **Flutter & Dart** and full-stack web with the **MERN** stack
+- 🎓 **B.Tech. in CSE (Data Science)** from **ABES Engineering College**, Ghaziabad, UP
+- 📱 Building cross-platform apps with **Flutter**, web apps with **React & Next.js**, and backends with **Spring Boot & Node.js**
+- 📍 Gurugram, Haryana, India
 - 💬 Looking to collaborate on **Open Source** projects
 - 🔭 Always exploring new tech — curious by default
-- 📝 Resume → **[View here](https://drive.google.com/file/d/1e3KG-G9WQyVb779OH3d8ZL1gNNkg80cc/view?usp=drive_link)**
+- 📝 Resume → **[View here](https://saiyam05.vercel.app/RESUME_SAIYAM_VERMA_2026.pdf)**
 - 📬 Reach out for **websites, apps, or collaboration**
 
 ---
@@ -81,6 +82,8 @@
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
   <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
   <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn UI" />
 </p>
 
 ### 🔧 Backend
@@ -90,6 +93,14 @@
   <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
   <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white" alt="Socket.io" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge" alt="WebSocket" />
+  <img src="https://img.shields.io/badge/Microservices-1F6FEB?style=for-the-badge" alt="Microservices" />
 </p>
 
 ### 🗄️ Databases & Cloud
@@ -99,6 +110,26 @@
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+</p>
+
+### 🧪 Testing & Automation
+<p align="left">
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Flutter_Test-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Test" />
+  <img src="https://img.shields.io/badge/Patrol-6E40C9?style=for-the-badge" alt="Patrol" />
+  <img src="https://img.shields.io/badge/API_Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="API Testing" />
+</p>
+
+### 🧠 CS Fundamentals
+<p align="left">
+  <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-30363D?style=for-the-badge" alt="Data Structures & Algorithms" />
+  <img src="https://img.shields.io/badge/OOP-30363D?style=for-the-badge" alt="OOP" />
+  <img src="https://img.shields.io/badge/DBMS-30363D?style=for-the-badge" alt="DBMS" />
+  <img src="https://img.shields.io/badge/Operating_Systems-30363D?style=for-the-badge" alt="Operating Systems" />
+  <img src="https://img.shields.io/badge/System_Design-30363D?style=for-the-badge" alt="System Design" />
 </p>
 
 ### 🛠️ Tools & DevOps
@@ -110,6 +141,11 @@
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
 </p>
 
 ---
@@ -117,7 +153,12 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://gh-readme-stats.vercel.app/api?username=vermasaiyam&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Saiyam's GitHub Stats" />
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AVermasaiyam"><img src="https://img.shields.io/github/issues-search?query=author%3AVermasaiyam%20type%3Apr&label=Public%20pull%20requests&style=for-the-badge&color=0e75b6" alt="Public pull requests" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3AVermasaiyam+is%3Amerged+-user%3AVermasaiyam"><img src="https://img.shields.io/github/issues-search?query=author%3AVermasaiyam%20type%3Apr%20is%3Amerged%20-user%3AVermasaiyam&label=Merged%20in%20open%20source&style=for-the-badge&color=8250df" alt="Merged in open source" /></a>
+</div>
+
+<div align="center">
+  <img height="180em" src="https://gh-readme-stats.vercel.app/api?username=vermasaiyam&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=21600" alt="Saiyam's GitHub Stats" />
   <img height="180em" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=vermasaiyam&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&count_private=true&include_all_commits=true" alt="Top Languages" />
 </div>
 
@@ -126,11 +167,11 @@
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vermasaiyam&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=vermasaiyam&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub Trophies" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vermasaiyam&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vermasaiyam&theme=tokyonight" alt="Activity Graph" />
 </div>
 
 ---
