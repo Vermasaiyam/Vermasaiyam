@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Saves each profile card into assets/. The README shows these copies, so a slow or
+# Saves each profile card into assets/, published to the output branch. The README shows those copies, so a slow or
 # dead card service can never leave a broken image: the last good copy simply stays.
 set -u
 cd "$(dirname "$0")/.."
